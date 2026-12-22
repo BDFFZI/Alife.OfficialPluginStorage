@@ -45,8 +45,8 @@ $zip = Get-Item -LiteralPath "$name ($folder).zip" -ErrorAction Stop
   {
     "Name": "真央 · 白裙版",
     "Folder": "mao",
-    "Size": 4507410,
-    "Sha256": "cd31bcd1372f96a55885dc540b290d2b5d5909559d8e5d1e998ab36ad19ae064"
+    "Size": 4508061,
+    "Sha256": "8e434ec32cfb5859b091b1dbb822e6cc8c1e2b0110b54f0965d1ae3d4da6fc0c"
   }
 ]
 ```
