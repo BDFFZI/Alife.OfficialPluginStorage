@@ -1,0 +1,1331 @@
+{
+  "Author": "hliko",
+  "Description": "",
+  "Collectors": [
+    {
+      "Name": "摧毀空中單位",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 0.5,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1088,
+          "Y": 62,
+          "Width": 384,
+          "Height": 381,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "空中"
+      }
+    },
+    {
+      "Name": "摧毀地面單位",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 0.5,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1190,
+          "Y": 167,
+          "Width": 189,
+          "Height": 278,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "位"
+      }
+    },
+    {
+      "Name": "已被击毀",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 2.0,
+      "ExpireSeconds": 1.0,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 920,
+          "Y": 22,
+          "Width": 208,
+          "Height": 80,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "已被"
+      }
+    },
+    {
+      "Name": "擊殺方使用的載具",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 10.0,
+      "ForcePush": false,
+      "Prerequisite": "已被击毀",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1290,
+          "Y": 246,
+          "Width": 347,
+          "Height": 81,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "分房權重",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 10.0,
+      "ForcePush": false,
+      "Prerequisite": "已被击毀",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1298,
+          "Y": 330,
+          "Width": 338,
+          "Height": 45,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "擊殺方使用的彈種",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 10.0,
+      "ForcePush": false,
+      "Prerequisite": "已被击毀",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1294,
+          "Y": 376,
+          "Width": 345,
+          "Height": 66,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "助攻",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1089,
+          "Y": 65,
+          "Width": 382,
+          "Height": 440,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "助攻"
+      }
+    },
+    {
+      "Name": "敵方損傷:重创",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 2.0,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 2106,
+          "Y": 13,
+          "Width": 273,
+          "Height": 48,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "重创"
+      }
+    },
+    {
+      "Name": "敵方損傷:全部成员昏迷(死亡)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 2106,
+          "Y": 13,
+          "Width": 273,
+          "Height": 48,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "成员昏迷"
+      }
+    },
+    {
+      "Name": "敵方損傷:燃油爆炸(死亡)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 2106,
+          "Y": 13,
+          "Width": 273,
+          "Height": 48,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "油"
+      }
+    },
+    {
+      "Name": "敵方損傷:弹药殉爆(死亡)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 2106,
+          "Y": 13,
+          "Width": 273,
+          "Height": 48,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "弹药"
+      }
+    },
+    {
+      "Name": "敵方損傷:致命攻击",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 2.0,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 2104,
+          "Y": 14,
+          "Width": 273,
+          "Height": 46,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "攻击"
+      }
+    },
+    {
+      "Name": "致命攻击中敵方地面載具的損傷",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 10.0,
+      "ForcePush": false,
+      "Prerequisite": "致命攻击",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2438,
+          "Y": 394,
+          "Width": 120,
+          "Height": 400,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "重创中敵方地面載具的損傷：",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 10.0,
+      "ForcePush": false,
+      "Prerequisite": "重创",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2438,
+          "Y": 394,
+          "Width": 120,
+          "Height": 400,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "勳章:双杀",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1095,
+          "Y": 148,
+          "Width": 362,
+          "Height": 348,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "双杀"
+      }
+    },
+    {
+      "Name": "勳章:三杀",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1086,
+          "Y": 146,
+          "Width": 387,
+          "Height": 356,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "三杀"
+      }
+    },
+    {
+      "Name": "勳章:四杀",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1086,
+          "Y": 146,
+          "Width": 387,
+          "Height": 356,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "4连杀"
+      }
+    },
+    {
+      "Name": "勳章:五杀",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1086,
+          "Y": 146,
+          "Width": 387,
+          "Height": 356,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "5连杀"
+      }
+    },
+    {
+      "Name": "勳章:陸战英豪",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1086,
+          "Y": 146,
+          "Width": 387,
+          "Height": 356,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "陆战英"
+      }
+    },
+    {
+      "Name": "勳章:空战英豪",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.5,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1086,
+          "Y": 146,
+          "Width": 387,
+          "Height": 356,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "空战英"
+      }
+    },
+    {
+      "Name": "加入战斗/重新部署",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 2.5,
+      "ExpireSeconds": 1.0,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1502,
+          "Y": 1490,
+          "Width": 638,
+          "Height": 98,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "加入战斗"
+      }
+    },
+    {
+      "Name": "重新部署中",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 2.0,
+      "ExpireSeconds": 1.0,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1504,
+          "Y": 1493,
+          "Width": 636,
+          "Height": 95,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(1)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 180,
+          "Y": 128,
+          "Width": 218,
+          "Height": 78,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(1) ",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 180,
+          "Y": 69,
+          "Width": 221,
+          "Height": 57,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(2)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 401,
+          "Y": 122,
+          "Width": 220,
+          "Height": 81,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(2) ",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 401,
+          "Y": 70,
+          "Width": 223,
+          "Height": 56,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(3)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 627,
+          "Y": 124,
+          "Width": 220,
+          "Height": 84,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(3) ",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 625,
+          "Y": 71,
+          "Width": 218,
+          "Height": 57,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(4) ",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 850,
+          "Y": 123,
+          "Width": 222,
+          "Height": 82,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(4) ",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 845,
+          "Y": 74,
+          "Width": 226,
+          "Height": 56,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(5)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1074,
+          "Y": 128,
+          "Width": 223,
+          "Height": 76,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(5)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1076,
+          "Y": 74,
+          "Width": 223,
+          "Height": 51,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(6)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1302,
+          "Y": 126,
+          "Width": 224,
+          "Height": 78,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(6)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1302,
+          "Y": 66,
+          "Width": 228,
+          "Height": 58,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(7) ",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1530,
+          "Y": 129,
+          "Width": 222,
+          "Height": 76,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(7) ",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1532,
+          "Y": 66,
+          "Width": 217,
+          "Height": 57,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(8)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1752,
+          "Y": 131,
+          "Width": 222,
+          "Height": 76,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(8)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1754,
+          "Y": 68,
+          "Width": 224,
+          "Height": 54,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(9)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 4.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1978,
+          "Y": 128,
+          "Width": 229,
+          "Height": 80,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(9)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 10.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1978,
+          "Y": 66,
+          "Width": 229,
+          "Height": 57,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "當前隊列的載具(10)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 10.0,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2210,
+          "Y": 124,
+          "Width": 224,
+          "Height": 82,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "選擇載具(10)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 10.0,
+      "ForcePush": false,
+      "Prerequisite": "重新部署中",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 2208,
+          "Y": 64,
+          "Width": 226,
+          "Height": 57,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "取消"
+      }
+    },
+    {
+      "Name": "重生點數",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 1.5,
+      "ForcePush": false,
+      "Prerequisite": "加入战斗/重新部署",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2501,
+          "Y": 16,
+          "Width": 51,
+          "Height": 23,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "任务获胜",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1177,
+          "Y": -2,
+          "Width": 202,
+          "Height": 61,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "完成"
+      }
+    },
+    {
+      "Name": "任务失敗",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1153,
+          "Y": 10,
+          "Width": 235,
+          "Height": 58,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "失敗"
+      }
+    },
+    {
+      "Name": "任務進行中退出(重生點耗盡)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1160,
+          "Y": 12,
+          "Width": 224,
+          "Height": 50,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "进行中"
+      }
+    },
+    {
+      "Name": "進入空戰對局",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1077,
+          "Y": 646,
+          "Width": 232,
+          "Height": 175,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "空战"
+      }
+    },
+    {
+      "Name": "進入陆战對局",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.3,
+      "ExpireSeconds": 0.8,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1079,
+          "Y": 648,
+          "Width": 232,
+          "Height": 179,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "陆战"
+      }
+    },
+    {
+      "Name": "陪玩验证器",
+      "IsEnable": false,
+      "IsValidator": true,
+      "DebounceSeconds": 2.0,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "CooldownSeconds": 90.0,
+      "Sampler": "TextSwitchConfig",
+      "Config": {
+        "Region": {
+          "X": -4,
+          "Y": 1572,
+          "Width": 518,
+          "Height": 26,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    }
+  ],
+  "BaseScreenWidth": 2560,
+  "BaseScreenHeight": 1600
+}

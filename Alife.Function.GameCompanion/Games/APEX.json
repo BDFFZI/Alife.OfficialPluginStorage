@@ -1,0 +1,791 @@
+{
+  "Author": "hliko",
+  "Description": "",
+  "Collectors": [
+    {
+      "Name": "当前介面:游戏大厅等待",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 60.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1170,
+          "Y": 388,
+          "Width": 203,
+          "Height": 67,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "游玩"
+      }
+    },
+    {
+      "Name": "开啟对局",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1170,
+          "Y": 388,
+          "Width": 203,
+          "Height": 67,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "计时"
+      }
+    },
+    {
+      "Name": "对局地图",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "开啟对局",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 140,
+          "Y": 262,
+          "Width": 260,
+          "Height": 51,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": null
+      }
+    },
+    {
+      "Name": "对局模式",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "开啟对局",
+      "CooldownSeconds": 10.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 156,
+          "Y": 100,
+          "Width": 356,
+          "Height": 126,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": null
+      }
+    },
+    {
+      "Name": "準備跳伞",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 30.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1020,
+          "Y": 1282,
+          "Width": 528,
+          "Height": 42,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "伞"
+      }
+    },
+    {
+      "Name": "跳傘中",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 30.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1270,
+          "Y": 1336,
+          "Width": 68,
+          "Height": 44,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "停止"
+      }
+    },
+    {
+      "Name": "敌方小队降落在附近",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 2172,
+          "Y": 277,
+          "Width": 252,
+          "Height": 38,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "小队.*附近"
+      }
+    },
+    {
+      "Name": "被击倒",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "CooldownSeconds": 30.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1266,
+          "Y": 1470,
+          "Width": 74,
+          "Height": 42,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "活"
+      }
+    },
+    {
+      "Name": "2号队友死亡",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "CooldownSeconds": 30.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 176,
+          "Y": 1236,
+          "Width": 162,
+          "Height": 34,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "死亡"
+      }
+    },
+    {
+      "Name": "1号队友死亡",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "CooldownSeconds": 30.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 180,
+          "Y": 1320,
+          "Width": 160,
+          "Height": 33,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "死亡"
+      }
+    },
+    {
+      "Name": "正在急救/被急救(看前面的陪玩訊息有沒有「被擊倒」來判定)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1758,
+          "Y": 1021,
+          "Width": 198,
+          "Height": 41,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "正在急救"
+      }
+    },
+    {
+      "Name": "救隊友/被隊友救(看前面的陪玩訊息有沒有「被擊倒」來判定)",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1090,
+          "Y": 1101,
+          "Width": 266,
+          "Height": 36,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "复活"
+      }
+    },
+    {
+      "Name": "正在重生隊友",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1753,
+          "Y": 1016,
+          "Width": 429,
+          "Height": 48,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "正在重生"
+      }
+    },
+    {
+      "Name": "死亡后进入观战",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 30.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1095,
+          "Y": 127,
+          "Width": 70,
+          "Height": 40,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "观战"
+      }
+    },
+    {
+      "Name": "全军覆没",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 30.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1142,
+          "Y": 499,
+          "Width": 141,
+          "Height": 77,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "全军"
+      }
+    },
+    {
+      "Name": "重生队友/被队友重生",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 30.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1154,
+          "Y": 1096,
+          "Width": 70,
+          "Height": 40,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "重生"
+      }
+    },
+    {
+      "Name": "小队数量",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "CooldownSeconds": 120.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2076,
+          "Y": 68,
+          "Width": 68,
+          "Height": 40,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "存活人数",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "小队数量",
+      "CooldownSeconds": 120.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2337,
+          "Y": 64,
+          "Width": 48,
+          "Height": 41,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "安全区回合",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "小队数量",
+      "CooldownSeconds": 120.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 130,
+          "Y": 421,
+          "Width": 48,
+          "Height": 41,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "安全区时间",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "小队数量",
+      "CooldownSeconds": 120.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 196,
+          "Y": 415,
+          "Width": 147,
+          "Height": 50,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "安全区开始缩小",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1005,
+          "Y": 274,
+          "Width": 544,
+          "Height": 95,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "安全区开始缩小"
+      }
+    },
+    {
+      "Name": "護甲進化等級",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "小队数量",
+      "CooldownSeconds": 240.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 32,
+          "Y": 1386,
+          "Width": 58,
+          "Height": 52,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "武器",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "小队数量",
+      "CooldownSeconds": 240.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2030,
+          "Y": 1532,
+          "Width": 408,
+          "Height": 40,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": null
+      }
+    },
+    {
+      "Name": "发现敌人",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 30.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 2172,
+          "Y": 278,
+          "Width": 252,
+          "Height": 38,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "敌人"
+      }
+    },
+    {
+      "Name": "敌方小队全灭",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1090,
+          "Y": 1099,
+          "Width": 202,
+          "Height": 38,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "敌方小队全灭"
+      }
+    },
+    {
+      "Name": "敌人的护甲碎了",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 2085,
+          "Y": 276,
+          "Width": 204,
+          "Height": 40,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "敌人的护盾碎了"
+      }
+    },
+    {
+      "Name": "碎甲的角色",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "敌人的护甲碎了",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2292,
+          "Y": 277,
+          "Width": 134,
+          "Height": 41,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": ""
+      }
+    },
+    {
+      "Name": "击倒敵人",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 952,
+          "Y": 1096,
+          "Width": 404,
+          "Height": 41,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "击倒"
+      }
+    },
+    {
+      "Name": "你已成为捍卫者（吃鸡）",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "CooldownSeconds": 0.0,
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1052,
+          "Y": 550,
+          "Width": 292,
+          "Height": 74,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "你已成为"
+      }
+    }
+  ],
+  "BaseScreenWidth": 2560,
+  "BaseScreenHeight": 1600
+}

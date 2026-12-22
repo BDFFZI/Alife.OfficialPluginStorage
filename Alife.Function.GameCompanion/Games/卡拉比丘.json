@@ -1,0 +1,770 @@
+{
+  "Author": "BDFFZI",
+  "Description": "",
+  "Collectors": [
+    {
+      "Name": "敌方得分",
+      "IsEnable": true,
+      "IsValidator": true,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1055,
+          "Y": 70,
+          "Width": 55,
+          "Height": 29,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "我方得分",
+      "IsEnable": true,
+      "IsValidator": true,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 812,
+          "Y": 72,
+          "Width": 58,
+          "Height": 22,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "总回合数",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 899,
+          "Y": 24,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "护甲值",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 1.2,
+      "ExpireSeconds": 1.2,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 385,
+          "Y": 985,
+          "Width": 65,
+          "Height": 31,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "血量值",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 1.2,
+      "ExpireSeconds": 1.2,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 385,
+          "Y": 1017,
+          "Width": 65,
+          "Height": 30,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "经济点",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1400,
+          "Y": 1033,
+          "Width": 71,
+          "Height": 25,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "弹药量",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1816,
+          "Y": 986,
+          "Width": 58,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "\\d+"
+      }
+    },
+    {
+      "Name": "击败敌人",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 897,
+          "Y": 646,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "击.*败"
+      }
+    },
+    {
+      "Name": "击倒敌人",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 899,
+          "Y": 646,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "击.*倒"
+      }
+    },
+    {
+      "Name": "助攻敌人",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 895,
+          "Y": 643,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "助.*攻"
+      }
+    },
+    {
+      "Name": "负伤倒地",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 118,
+          "Y": 1028,
+          "Width": 0,
+          "Height": 0,
+          "IsTriangle": false,
+          "IsPoint": true,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 175,
+          "StartAngle": 229.0,
+          "SweepAngle": 83.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "目标",
+            "Hex": "#980000",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "死亡观战阶段",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 5.0,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextSwitchConfig",
+      "Config": {
+        "Region": {
+          "X": 763,
+          "Y": 1038,
+          "Width": 72,
+          "Height": 33,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "观.*战"
+      }
+    },
+    {
+      "Name": "战前准备阶段",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextSwitchConfig",
+      "Config": {
+        "Region": {
+          "X": 892,
+          "Y": 173,
+          "Width": 140,
+          "Height": 37,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "准.*备"
+      }
+    },
+    {
+      "Name": "开局选人阶段",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextSwitchConfig",
+      "Config": {
+        "Region": {
+          "X": 899,
+          "Y": 22,
+          "Width": 126,
+          "Height": 36,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "选.*择"
+      }
+    },
+    {
+      "Name": "阵营互换阶段",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextSwitchConfig",
+      "Config": {
+        "Region": {
+          "X": 898,
+          "Y": 24,
+          "Width": 122,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "互.*换"
+      }
+    },
+    {
+      "Name": "作战结束阶段",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "TextSwitchConfig",
+      "Config": {
+        "Region": {
+          "X": 900,
+          "Y": 24,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "结.*束"
+      }
+    },
+    {
+      "Name": "回合胜利",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 779,
+          "Y": 289,
+          "Width": 365,
+          "Height": 108,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "胜.*利"
+      }
+    },
+    {
+      "Name": "回合失败",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "TextTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 781,
+          "Y": 289,
+          "Width": 362,
+          "Height": 107,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "RegexFilter": "失.*败"
+      }
+    },
+    {
+      "Name": "前方有敌人",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 2.0,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1565,
+          "Y": 388,
+          "Width": 0,
+          "Height": 0,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": true,
+          "Radius": 265,
+          "StartAngle": 219.0,
+          "SweepAngle": 102.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "目标",
+            "Hex": "#FF0026",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "左边有敌人",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 2.0,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1565,
+          "Y": 385,
+          "Width": 0,
+          "Height": 0,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": true,
+          "Radius": 242,
+          "StartAngle": 143.0,
+          "SweepAngle": 75.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "目标",
+            "Hex": "#FF0026",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "右边有敌人",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 2.0,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1569,
+          "Y": 388,
+          "Width": 0,
+          "Height": 0,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": true,
+          "Radius": 243,
+          "StartAngle": 321.0,
+          "SweepAngle": 79.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "目标",
+            "Hex": "#FF0026",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "后方有敌人",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 2.0,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 1569,
+          "Y": 388,
+          "Width": 0,
+          "Height": 0,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": true,
+          "Radius": 243,
+          "StartAngle": 40.0,
+          "SweepAngle": 104.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "目标",
+            "Hex": "#FF0026",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "我方1号倒地",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 396,
+          "Y": 70,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": true,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "颜色1",
+            "Hex": "#E03831",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "我方2号倒地",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 472,
+          "Y": 70,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": true,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "颜色1",
+            "Hex": "#E03831",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "我方3号倒地",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 548,
+          "Y": 70,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": true,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "颜色1",
+            "Hex": "#E03831",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "我方4号倒地",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 623,
+          "Y": 69,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": true,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "颜色1",
+            "Hex": "#E03831",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "我方5号倒地",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Prerequisite": "",
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 699,
+          "Y": 69,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": true,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "颜色1",
+            "Hex": "#E03831",
+            "Tolerance": 3
+          }
+        ]
+      }
+    }
+  ],
+  "BaseScreenWidth": 1920,
+  "BaseScreenHeight": 1080
+}

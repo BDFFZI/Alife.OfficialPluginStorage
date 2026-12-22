@@ -1,0 +1,358 @@
+{
+  "Author": "Cvelomy9.",
+  "Description": "",
+  "Collectors": [
+    {
+      "Name": "新队长标记",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Sampler": "ColorTriggerConfig",
+      "Config": {
+        "Region": {
+          "X": 573,
+          "Y": 5,
+          "Width": 1329,
+          "Height": 113,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "新队长标记",
+            "Hex": "#3FFF00",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "弹药状况",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Sampler": "ColorContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2500,
+          "Y": 1367,
+          "Width": 22,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "快打空了",
+            "Hex": "#FF6100",
+            "Tolerance": 3
+          },
+          {
+            "Name": "还剩一半",
+            "Hex": "#FF9000",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "占领点进度",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Sampler": "ColorContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2425,
+          "Y": 17,
+          "Width": 119,
+          "Height": 87,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "被敌人占领",
+            "Hex": "#FF002C",
+            "Tolerance": 3
+          },
+          {
+            "Name": "我方占领中",
+            "Hex": "#1777FF",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "驾驶载具总血量",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Sampler": "ColorContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1090,
+          "Y": 1283,
+          "Width": 339,
+          "Height": 37,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "低血量",
+            "Hex": "#FF6100",
+            "Tolerance": 3
+          },
+          {
+            "Name": "中血量",
+            "Hex": "#FF9000",
+            "Tolerance": 3
+          },
+          {
+            "Name": "极低血量",
+            "Hex": "#FF002C",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "驾驶载具引擎血量",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Sampler": "ColorContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1550,
+          "Y": 1207,
+          "Width": 71,
+          "Height": 72,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "低血量",
+            "Hex": "#FF6100",
+            "Tolerance": 3
+          },
+          {
+            "Name": "极低血量",
+            "Hex": "#FF002C",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "驾驶载具履带或轮胎血量",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Sampler": "ColorContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1625,
+          "Y": 1208,
+          "Width": 63,
+          "Height": 71,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "低血量",
+            "Hex": "#FF6100",
+            "Tolerance": 3
+          },
+          {
+            "Name": "极低血量",
+            "Hex": "#FF002C",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "队友倒下",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Sampler": "ColorContentConfig",
+      "Config": {
+        "Region": {
+          "X": 39,
+          "Y": 1016,
+          "Width": 316,
+          "Height": 343,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "有队友倒下",
+            "Hex": "#9B2C23",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "被击倒",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Sampler": "ColorContentConfig",
+      "Config": {
+        "Region": {
+          "X": 1201,
+          "Y": 839,
+          "Width": 160,
+          "Height": 153,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "被敌方击倒",
+            "Hex": "#FF3F3F",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "需要治疗",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": false,
+      "Sampler": "ColorContentConfig",
+      "Config": {
+        "Region": {
+          "X": 2438,
+          "Y": 1173,
+          "Width": 110,
+          "Height": 121,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "流血中",
+            "Hex": "#DA6800",
+            "Tolerance": 3
+          }
+        ]
+      }
+    },
+    {
+      "Name": "前线电台血量",
+      "IsEnable": true,
+      "IsValidator": false,
+      "DebounceSeconds": 0.6,
+      "ExpireSeconds": 0.6,
+      "ForcePush": true,
+      "Sampler": "ColorContentConfig",
+      "Config": {
+        "Region": {
+          "X": 479,
+          "Y": 428,
+          "Width": 120,
+          "Height": 32,
+          "IsTriangle": false,
+          "IsPoint": false,
+          "Triangle": null,
+          "IsSector": false,
+          "Radius": 100,
+          "StartAngle": 0.0,
+          "SweepAngle": 90.0
+        },
+        "ColorOptions": [
+          {
+            "Name": "前线电台掉血",
+            "Hex": "#FF9000",
+            "Tolerance": 3
+          },
+          {
+            "Name": "前线电台低血量",
+            "Hex": "#FF6100",
+            "Tolerance": 3
+          },
+          {
+            "Name": "前线电台极低血量",
+            "Hex": "#FF002C",
+            "Tolerance": 3
+          }
+        ]
+      }
+    }
+  ],
+  "BaseScreenWidth": 2560,
+  "BaseScreenHeight": 1440
+}
